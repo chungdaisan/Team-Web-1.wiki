@@ -18,5 +18,8 @@ https://github.com
 Việc đăng ký một tài khoản là đơn giản, bạn chỉ cần nhập username/password và địa chỉ email. Sau khi đăng ký xong bạn cần vào Email kích hoạt tài khoản.
 III- Tạo GitHub Repository
 Sau khi đăng ký xong tài khoản GitHub, và đăng nhập vào. Bạn có thể tạo một GitHub Repository.
-
+IV- Download & cài đặt GitHub Desktop
+GitHub Desktop về bản chất là một công cụ trực quan cho phép bạn quản lý Local Repository (Kho chứa địa phương) trên máy tính của bạn.
+Để download GitHub Desktop bạn vào địa chỉ:
+https://desktop.github.com/
 
